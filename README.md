@@ -40,7 +40,12 @@ Click on link to get forwarded to interactive chart or check out my skills down 
 [![Transformers](https://img.shields.io/badge/Transformers-3B3B98?style=for-the-badge)](https://huggingface.co/transformers/)
 [![FAISS](https://img.shields.io/badge/FAISS-1A1A1A?style=for-the-badge)](https://faiss.ai/)
 [![QDRANT](https://img.shields.io/badge/QDRANT-FF0000?style=for-the-badge)](https://qdrant.tech/)
+
+#### Agents
 [![LangChain](https://img.shields.io/badge/LangChain-6E43B7?style=for-the-badge)](https://www.langchain.com/)
+[![LangSmith](https://img.shields.io/badge/LangSmith-6E43B7?style=for-the-badge)](https://www.langchain.com/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-6E43B7?style=for-the-badge)](https://www.langchain.com/)
+[![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/bedrock/?trk=5d83343f-40c5-4167-8ec4-5b70bac566f7&sc_channel=ps&trk=a3a1d5b1-eaa2-4ade-8305-ede5684ce2b6&sc_channel=ps&ef_id=CjwKCAjwidXQBhAZEiwA4egw6N9nWF26-Zk9MiJirnBp_2t6ozptmskM1WwrYSuK7cJNFkX1W8weEhoCgTwQAvD_BwE:G:s&s_kwcid=AL!4422!3!795841353793!e!!g!!aws%20bedrock!23533256362!196289137801&gad_campaignid=23533256362&gbraid=0AAAAADjHtp-nqEscVsSd5kBMdLoCkUM_f&gclid=CjwKCAjwidXQBhAZEiwA4egw6N9nWF26-Zk9MiJirnBp_2t6ozptmskM1WwrYSuK7cJNFkX1W8weEhoCgTwQAvD_BwE)
 
 ---
 
