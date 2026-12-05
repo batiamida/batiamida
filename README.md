@@ -33,6 +33,7 @@ Click on link to get forwarded to interactive chart or check out my skills down 
 
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![PyTorch Lightning](https://img.shields.io/badge/PyTorch_Lightning-792EE5?style=for-the-badge)](https://www.pytorchlightning.ai/)
+[![TensorBoard](https://shields.io)](https://www.tensorflow.org/tensorboard)
 [![ONNX](https://img.shields.io/badge/ONNX-3D6DBC?style=for-the-badge)](https://onnx.ai/)
 [![TFLite](https://img.shields.io/badge/TFLite-FF6F00?style=for-the-badge)](https://www.tensorflow.org/lite)
 [![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge)](https://opencv.org/)
@@ -40,6 +41,7 @@ Click on link to get forwarded to interactive chart or check out my skills down 
 [![Transformers](https://img.shields.io/badge/Transformers-3B3B98?style=for-the-badge)](https://huggingface.co/transformers/)
 [![FAISS](https://img.shields.io/badge/FAISS-1A1A1A?style=for-the-badge)](https://faiss.ai/)
 [![QDRANT](https://img.shields.io/badge/QDRANT-FF0000?style=for-the-badge)](https://qdrant.tech/)
+[![OpenVINO](https://shields.io)](https://docs.openvino.ai/)
 
 #### Agents
 [![LangChain](https://img.shields.io/badge/LangChain-6E43B7?style=for-the-badge)](https://www.langchain.com/)
@@ -70,6 +72,7 @@ Click on link to get forwarded to interactive chart or check out my skills down 
 [![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/)
 [![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge)](https://www.rabbitmq.com/)
 [![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)](https://www.jenkins.io/)
+[![GStreamer](https://shields.io)](https://github.com/GStreamer/gstreamer)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
 [![Evidently](https://img.shields.io/badge/Evidently-6C63FF?style=for-the-badge)](https://evidentlyai.com/)
 [![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)](https://airflow.apache.org/)
